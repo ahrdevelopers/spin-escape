@@ -1,0 +1,15 @@
+{
+"companyName": "KasSanity",
+"productName": "Spin Escape!",
+"dataUrl": "Spin Escape! (Poki).data.unityweb",
+"wasmCodeUrl": "Spin Escape! (Poki).wasm.code.unityweb",
+"wasmFrameworkUrl": "Spin Escape! (Poki).wasm.framework.unityweb",
+"asmCodeUrl": "Spin Escape! (Poki).asm.code.unityweb",
+"asmMemoryUrl": "Spin Escape! (Poki).asm.memory.unityweb",
+"asmFrameworkUrl": "Spin Escape! (Poki).asm.framework.unityweb",
+"TOTAL_MEMORY": 268435456,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20"
+}
